@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/ruvson-rse2"><img src="banner.png" width="100%" alt="ruvson-rse2 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/ruvson-rse2@main/repo-muse.svg" width="100%" alt="Муза ruvson-rse2: мастерская НОТЫ-ЛЕНТЫ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 85 | 8 | 95 | 2026-11-28 | 6 |
+| 90 | 11 | 108 | 2026-11-30 | 6 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# ruvson-rse2
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/ruvson-rse2"><img src="banner.png" width="100%" alt="ruvson-rse2 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # ruvson-rse2
 
